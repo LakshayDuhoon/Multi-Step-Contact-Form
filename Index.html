@@ -14,6 +14,257 @@
     <title>Multi Step Contact Form</title>
   </head>
   <body>
+    <main>
+      <div class="form">
+        <div class="sidebar">
+          <div class="step-1 steps">
+            <div class="bullet b-1 selected">
+              <p class="number">1</p>
+            </div>
+            <div class="step-title">
+              <p class="step-count">STEP 1</p>
+              <h3 class="title">YOUR INFO</h3>
+            </div>
+          </div>
+
+          <div class="step-2 steps">
+            <div class="bullet b-2">
+              <p class="number">2</p>
+            </div>
+            <div class="step-title">
+              <p class="step-count">STEP 2</p>
+              <h3 class="title">SELECT PLANS</h3>
+            </div>
+          </div>
+
+          <div class="step-3 steps">
+            <div class="bullet b-3">
+              <p class="number">3</p>
+            </div>
+            <div class="step-title">
+              <p class="step-count">STEP 3</p>
+              <h3 class="title">ADD ONS</h3>
+            </div>
+          </div>
+
+          <div class="step-4 steps">
+            <div class="bullet b-4">
+              <p class="number">4</p>
+            </div>
+            <div class="step-title">
+              <p class="step-count">STEP 4</p>
+              <h3 class="title">SUMMARY</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-main">
+          <!-- Step-1 -->
+          <div class="step_1">
+            <h1 class="heading">Personal Info</h1>
+            <p class="description">
+              Please provide your name, email address, and phone number.
+            </p>
+            <div class="name input">
+              <div class="error-label">
+                <label for="name" class="form-label">Name</label>
+                <p class="error hide">This field is required.</p>
+              </div>
+              <input
+                type="text"
+                class="form-input"
+                id="name"
+                placeholder="e.g.Stephen King"
+              />
+            </div>
+            <div class="email address input">
+              <div class="error-label">
+                <label for="email" class="form-label">Email Address</label>
+                <p class="error hide">This field is required.</p>
+                <p class="invalid hide red">This is an invalid email.</p>
+              </div>
+              <input
+                type="text"
+                class="form-input"
+                id="email"
+                placeholder="e.g.stephenking@lorem.com"
+              />
+            </div>
+            <div class="Phone Number input">
+              <div class="error-label">
+                <label for="phone" class="form-label">Phone Number</label>
+                <p class="error hide">This field is required.</p>
+              </div>
+              <input
+                type="text"
+                class="form-input"
+                id="phone"
+                placeholder="e.g. + 123 456 7890"
+                maxlength="10"
+              />
+            </div>
+            <div class="next">
+              <button class="next-btn nextBtn form-btn">Next Step</button>
+            </div>
+          </div>
+          <!-- Step-2 -->
+          <div class="step_2 hide">
+            <h1 class="heading">Select your plan</h1>
+            <p class="description">
+              You have the option of monthly or yearly billing.
+            </p>
+
+            <div class="cards">
+              <div class="card arcade">
+                <img src="Images/icon-arcade.svg" alt="" class="card-icon" />
+                <div class="card-name">
+                  <h5 class="c-name">Arcade</h5>
+                  <p class="price p-monthly">$9/mo</p>
+                  <p class="price p-yearly hide">$90/yr</p>
+                  <p class="free hide">2 months free</p>
+                </div>
+              </div>
+              <div class="card advance">
+                <img src="Images/icon-advanced.svg" alt="" class="card-icon" />
+                <div class="card-name">
+                  <h5 class="c-name">Advanced</h5>
+                  <p class="price p-monthly">$12/mo</p>
+                  <p class="price p-yearly hide">$120/yr</p>
+                  <p class="free hide">2 months free</p>
+                </div>
+              </div>
+              <div class="card pro">
+                <img src="Images/icon-pro.svg" alt="" class="card-icon" />
+                <div class="card-name">
+                  <h5 class="c-name">Pro</h5>
+                  <p class="price p-monthly">$15/mo</p>
+                  <p class="price p-yearly hide">$150/yr</p>
+                  <p class="free hide">2 months free</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="switch-container">
+              <p class="monthly blue">Monthly</p>
+              <div class="switch">
+                <div class="circle"></div>
+              </div>
+              <p class="yearly">Yearly</p>
+            </div>
+
+            <div class="next_go-back">
+              <p class="go-back">Go Back</p>
+              <div class="next_btn nextBtn">Next Step</div>
+            </div>
+          </div>
+
+          <!-- Step-3 -->
+
+          <div class="step_3 hide">
+            <h1 class="heading">Pick add-ons</h1>
+            <p class="description">
+              Add-ons help enhance your gaming expirience.
+            </p>
+
+            <div class="add-ons-container">
+              <div class="check-box addon-1">
+                <div class="check">
+                  <input type="checkbox" class="checkbox c-1" />
+                  <div class="check-head">
+                    <h5 class="check-heading h1">Online service</h5>
+                    <p class="check-desc">Access to multiplayer games</p>
+                  </div>
+                </div>
+                <p class="check-price p-monthly p-1">+$1/mo</p>
+                <p class="check-price p-yearly hide p-1">+$10/yr</p>
+              </div>
+
+              <div class="check-box addon-2">
+                <div class="check">
+                  <input type="checkbox" class="checkbox c-2" />
+                  <div class="check-head">
+                    <h5 class="check-heading h3">Larger storage</h5>
+                    <p class="check-desc d-2">Extra 1tb of cloud save</p>
+                  </div>
+                </div>
+                <p class="check-price p-monthly p-2">+$2/mo</p>
+                <p class="check-price p-yearly hide p-2">+$20/yr</p>
+              </div>
+
+              <div class="check-box addon-3">
+                <div class="check">
+                  <input type="checkbox" class="checkbox c-3" />
+                  <div class="check-head">
+                    <h5 class="check-heading h3">Customizable profile</h5>
+                    <p class="check-desc d-3">Custom theme on your profile</p>
+                  </div>
+                </div>
+                <p class="check-price p-monthly p-3">+$2/mo</p>
+                <p class="check-price p-yearly hide p-3">+$20/yr</p>
+              </div>
+            </div>
+
+            <div class="next_go-back check_back">
+              <p class="go-back">Go Back</p>
+              <div class="next_btn nextBtn">Next Step</div>
+            </div>
+          </div>
+
+          <!-- Step-4 -->
+
+          <div class="step_4 hide">
+            <h1 class="heading">Finishing up</h1>
+            <p class="description">
+              Double evrything looks OK before confirming.
+            </p>
+
+            <div class="summary">
+              <div class="header">
+                <div class="plan">
+                  <h4 class="plan-type">
+                    <span class="type"></span><span class="time"></span>
+                  </h4>
+                  <p class="change">Change</p>
+                </div>
+                <p class="plan-price"><span class="fee"></span></p>
+              </div>
+              <div class="extra1">
+                <p class="extra-type"><span class="extra-name n1"></span></p>
+                <p class="extra-fee"><span class="extra-price e1"></span></p>
+              </div>
+              <div class="extra2">
+                <p class="extra-type"><span class="extra-name n2"></span></p>
+                <p class="extra-fee"><span class="extra-price e2"></span></p>
+              </div>
+              <div class="extra3">
+                <p class="extra-type"><span class="extra-name n3"></span></p>
+                <p class="extra-fee"><span class="extra-price e3"></span></p>
+              </div>
+            </div>
+
+            <div class="total-cont">
+              <p class="total">Total <span class="per"></span></p>
+              <p class="total-price"><span class="total-p"></span></p>
+            </div>
+
+            <div class="complete">
+              <p class="go-back">Go Back</p>
+              <div class="completebtn">Complete</div>
+            </div>
+          </div>
+
+          <div class="completed-page none">
+            <img src="Images/icon-thank-you.svg" alt="" class="tick" />
+            <h1 class="thank-you">Thank you!</h1>
+            <p class="thank-desc">
+              Thanks for confirming your description! We hope you have fun using
+              our platform. I you ever need support, please feel free toemail us
+              at support@loremgaming.com
+            </p>
+          </div>
+        </div>
+      </div>
+    </main>
     <script src="Script.js"></script>
   </body>
 </html>
